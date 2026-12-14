@@ -2,7 +2,7 @@
     "name": "tsdown-preset",
     "type": "module",
     "version": "1.0.6",
-    "packageManager": "pnpm@10.34.9",
+    "packageManager": "pnpm@10.34.10",
     "description": "An opinionated preset for tsdown.",
     "author": "lonewolfyx",
     "license": "MIT",
@@ -36,12 +36,12 @@
     "devDependencies": {
         "@antfu/eslint-config": "^7.7.3",
         "@lonewolfyx/tsconfig": "^0.0.6",
-        "@types/node": "^26.6.11",
+        "@types/node": "^26.6.12",
         "eslint": "^9.39.5",
         "jiti": "^2.7.0",
         "lint-staged": "^17.7.0",
         "simple-git-hooks": "^2.14.0",
-        "tsdown": "^0.23.8",
+        "tsdown": "^0.23.10",
         "tsup": "^9.0.0",
         "tsx": "^4.23.15",
         "typescript": "^6.0.3"
